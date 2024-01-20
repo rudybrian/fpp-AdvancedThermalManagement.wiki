@@ -38,7 +38,7 @@ sudo usermod -a -G i2c fpp
 ### Installing circuitpython
 ```
 sudo apt-get install python3-pip
-sudo apt-get install python3-libgpiod
+sudo apt-get install python3-libgpiod (Note that this is removed in the FPP base image (see SD/FPP_Install.sh), so we need to install it again)
 pip3 install --upgrade RPi.GPIO
 pip3 install --upgrade adafruit-blinka
 Note that this installs a bunch of stuff in /home/fpp/.local because it doesn't have root permission
